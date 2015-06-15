@@ -1,6 +1,7 @@
 The use of the androidsvgdrawable-plugin in conjunction with flavors is straightforward.
 
-# Add a source directory for each flavor
+### Add a source directory for each flavor
+
 Generated drawable will be written in a directory specific to each **flavor** :
 
 ```gradle
@@ -13,7 +14,7 @@ sourceSets{
 
 Remember that building your application against a flavor will merge resources in order. **Flavor** _specific_ drawable will only be overriden by **buildType** _specific_ resources. See http://tools.android.com/tech-docs/new-build-system/resource-merging for more informations.
 
-# Configure a task for each flavour
+### Configure a task for each flavour
 For each **flavor**, configure a regular `SvgDrawableTask` that will be executed before the android `preBuild` task. A best practice is to put SVG that are specific to a **flavor** into a **flavor** suffixed directory.
 
 ```gradle
