@@ -8,7 +8,7 @@ Generated drawable will be written in a directory specific to each **flavor** :
 sourceSets{
     main.res.srcDirs = [main.res.srcDirs, "build/generated/res/main"]
     flavor1.res.srcDirs = [flavor1.res.srcDirs, "build/generated/res/flavor1"]
-    flavor2.res.srcDirs = [flavor1.res.srcDirs, "build/generated/res/flavor2"]
+    flavor2.res.srcDirs = [flavor2.res.srcDirs, "build/generated/res/flavor2"]
 }
 ```
 
